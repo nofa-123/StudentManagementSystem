@@ -1,0 +1,14 @@
+/home/nofa/StudentManagementSystem/bin/Debug/net8.0/StudentManagementSystem
+/home/nofa/StudentManagementSystem/bin/Debug/net8.0/StudentManagementSystem.deps.json
+/home/nofa/StudentManagementSystem/bin/Debug/net8.0/StudentManagementSystem.runtimeconfig.json
+/home/nofa/StudentManagementSystem/bin/Debug/net8.0/StudentManagementSystem.dll
+/home/nofa/StudentManagementSystem/bin/Debug/net8.0/StudentManagementSystem.pdb
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.AssemblyInfoInputs.cache
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.AssemblyInfo.cs
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.csproj.CoreCompileInputs.cache
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.dll
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/refint/StudentManagementSystem.dll
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.pdb
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/StudentManagementSystem.genruntimeconfig.cache
+/home/nofa/StudentManagementSystem/obj/Debug/net8.0/ref/StudentManagementSystem.dll
